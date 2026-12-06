@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "bookeasy",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": { "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "bookeasy", "database_id": "810905f4-74be-42aa-a565-fb04cbbf75b7", "migrations_dir": "migrations" }],
+  "routes": [{ "pattern": "bookeasy.shyammakwana.com", "custom_domain": true }],
+  "vars": { "APP_URL": "https://bookeasy.shyammakwana.com", "MAIL_FROM": "BookEasy <bookeasy@shyammakwana.com>", "MAIL_REPLY_TO": "hello@shyammakwana.com" },
+  "observability": { "enabled": true }
+}
